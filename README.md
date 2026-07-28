@@ -11,7 +11,6 @@ This is going to be hopefully as usefull for future apprentices as it was for me
 This Project should have at least the following features:
 
 * Text-Editor
-* Possibilities to save, export and load configurations from CNC-Maschine's
 * Adjustment and Configuration of Material and Tools
 * Easy to use and understand UI
 * Visualisation of programmed CNC Code
@@ -21,11 +20,11 @@ The following features are a nice to have features, which are not too esential, 
 * Syntax-Highlighting
 * Debugging features
 * Code Completions
+* Possibilities to save, export and load configurations from CNC-Maschine's
 
 ## How to run
 
-`docker build -t cnc_sim .`  
-`docker run cnc_sim`
+
 
 ## Used External Libraries
 
